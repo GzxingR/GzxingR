@@ -26,11 +26,11 @@ gameboost 是一个晚上提交 12 次改出来的。pi-desktop-genui 到现在�
 <!-- BEGIN:RECENT -->
 | 仓库 | 说明 | 最近推送 |
 | :--- | :--- | :--- |
+| [limbus-canto10-mod](https://github.com/GzxingR/limbus-canto10-mod) | Limbus Company Canto X 西西弗百货 Boss 人格替换 Mod（Lethe 私服，14 个人格）+ 映射战斗单人化 | 2026-12-18 |
 | [llm-frontier-radar](https://github.com/GzxingR/llm-frontier-radar) | Find models a relay serves but never lists — frontier model radar, zero-token probes, WAF-safe | 2026-11-19 |
 | [modelprobe](https://github.com/GzxingR/modelprobe) | Open-source OpenAI-compatible model availability probe and provider operations console | 2026-11-16 |
 | [portdeck](https://github.com/GzxingR/portdeck) | 本机端口总控台 — 一眼看清每个端口在干什么，并且能直接点开。零依赖 Node 服务 + 自动识别用途。 | 2026-11-14 |
 | [dsh-aesthetic-library](https://github.com/GzxingR/dsh-aesthetic-library) | DSH (DeepSeek Harness) plugin: 审美库 Tab + @ trigger, wrapping code-animation-prompts (341 styles). Integration code only; no upstream assets bundled. | 2026-11-13 |
-| [modao-open](https://github.com/GzxingR/modao-open) | Zero-dependency MIT mobile prototyping workbench in the browser: device canvas, 16 components, drag/resize/snap, click interactions, live preview, PNG/JSON export, BYO API key AI. | 2026-11-12 |
 <!-- END:RECENT -->
 
 ## 这页怎么更新
